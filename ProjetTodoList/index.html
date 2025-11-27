@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="div-global">
+        <form action="">
+            <div class="div-input">
+                <label for="">Tâches</label>
+                <input type="text" name="tache" id="tache" placeholder="Entrer une tâche ">
+            </div>
+            <input type="submit" value="Ajouter" class="btn-ajouter">
+        </form>
+
+        <div class="div-mere-btn-filtre">
+            <div class="div-fille-btn-filtre">
+                <button class="btn-afficher-tout">
+                    Afficher tout
+                </button>
+                <button class="btn-masquer-les-terminees">
+                    Masquer les terminées
+                </button>
+            </div>
+            <div class="div-nb">
+               <div><p>Nb totale: </p><p class="nb-tous-t"></p></div>
+               <div> <p>Nb Tâches terminées: </p><p class="nb-tache-t"></p></div>
+            </div>
+        </div>
+        <div class="conteneurPrincipale classe2 classe3"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
