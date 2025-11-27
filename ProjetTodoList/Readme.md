@@ -18,7 +18,7 @@ Une application **ToDoList** simple et élégante qui te permet de gérer tes t�
 
 ## 📸 Capture d’écran
 
-## ![Capture d’écran de l’application ToDoList](../../todolist.png)
+## ![Capture d’écran de l’application ToDoList](public/assets/todolist.png)
 
 ## 🛠 Installation et utilisation
 
